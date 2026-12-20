@@ -1,0 +1,100 @@
+{
+  "experiment": "augmented",
+  "labels": {
+    "ArmRaise": 0,
+    "JumpingJacks": 1,
+    "Squat": 2
+  },
+  "train": {
+    "ArmRaise": [
+      {
+        "file": "ArmRaise_01.npz",
+        "frames": 438,
+        "windows": 28
+      },
+      {
+        "file": "ArmRaise_02.npz",
+        "frames": 383,
+        "windows": 24
+      },
+      {
+        "file": "ArmRaise_03.npz",
+        "frames": 543,
+        "windows": 35
+      },
+      {
+        "file": "ArmRaise_05.npz",
+        "frames": 384,
+        "windows": 24
+      }
+    ],
+    "JumpingJacks": [
+      {
+        "file": "JumpingJacks_01.npz",
+        "frames": 243,
+        "windows": 15
+      },
+      {
+        "file": "JumpingJacks_02.npz",
+        "frames": 287,
+        "windows": 18
+      },
+      {
+        "file": "JumpingJacks_03.npz",
+        "frames": 353,
+        "windows": 22
+      },
+      {
+        "file": "JumpingJacks_05.npz",
+        "frames": 322,
+        "windows": 20
+      }
+    ],
+    "Squat": [
+      {
+        "file": "Squat_01.npz",
+        "frames": 468,
+        "windows": 30
+      },
+      {
+        "file": "Squat_02.npz",
+        "frames": 407,
+        "windows": 26
+      },
+      {
+        "file": "Squat_03.npz",
+        "frames": 608,
+        "windows": 39
+      },
+      {
+        "file": "Squat_05.npz",
+        "frames": 476,
+        "windows": 30
+      }
+    ]
+  },
+  "val": {
+    "ArmRaise": [
+      {
+        "file": "ArmRaise_04.npz",
+        "frames": 409,
+        "windows": 26
+      }
+    ],
+    "JumpingJacks": [
+      {
+        "file": "JumpingJacks_04.npz",
+        "frames": 377,
+        "windows": 24
+      }
+    ],
+    "Squat": [
+      {
+        "file": "Squat_04.npz",
+        "frames": 526,
+        "windows": 34
+      }
+    ]
+  },
+  "note": "Test clips excluded. Height correction applied to each input. No sample leakage across source videos."
+}
